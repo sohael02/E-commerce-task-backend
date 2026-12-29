@@ -23,7 +23,7 @@ public class ProductDataLoader implements CommandLineRunner {
     @Override
     public void run(String... args) throws Exception {
         if (productRepository.count() == 0) {
-            ClassPathResource resource = new ClassPathResource("products.json");
+            ClassPathResource resource = new ClassPathResource("FakeStore.json");
             List<Product> products = objectMapper.readValue(resource.getInputStream(),
                     new TypeReference<List<Product>>() {});
 
