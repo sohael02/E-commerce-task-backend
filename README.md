@@ -1,42 +1,49 @@
-# E-commerce task backend
+# E-commerce Task Backend
 
-Spring Boot backend implementation for the FakeStore product CRUD task.
+Name: Shaik Sohael
 
-## Student Details
+Registration Number: AP23110020003
 
-- Name: Shaik Sohael
-- Registration Number: AP23110020003
+## About
 
-## Task Information
+This is my Spring Boot backend project for the FakeStore API task. Sir told us to use the given product data only. The application loads the 20 products into H2 database when it starts.
 
-Sir instructed that the supplied FakeStore API product data is to be used only. The project loads the 20 supplied products into an H2 database on startup.
+The project has product CRUD operations, pagination and basic validation.
 
-## Features
+## Technologies
 
-- Create, get all, get by ID, update, and delete products
-- Pagination and sorting using Spring Data JPA
-- `@Valid` and Bean Validation annotations
-- Custom `ProductNotFoundException`
-- `GlobalExceptionHandler`
-- Appropriate HTTP status codes
-- H2 in-memory database
+- Java 17
+- Spring Boot
+- Spring Data JPA
+- H2 Database
+- Maven
 
-## Run
+## How to run
 
-```bash
+Open the project in VS Code or Eclipse and run:
+
 mvn spring-boot:run
-```
 
-Base URL: `http://localhost:8080/api/products`
+Server: http://localhost:8080
 
-## API Endpoints
+## APIs
 
-| Method | Endpoint | Description |
-|---|---|---|
-| POST | `/api/products` | Create product |
-| GET | `/api/products` | Get paginated products |
-| GET | `/api/products/{id}` | Get product by ID |
-| PUT | `/api/products/{id}` | Update product |
-| DELETE | `/api/products/{id}` | Delete product |
+POST /api/products
 
-Example pagination: `/api/products?page=0&size=5&sortBy=title`
+GET /api/products?page=0&size=5
+
+GET /api/products/{id}
+
+PUT /api/products/{id}
+
+DELETE /api/products/{id}
+
+## Postman testing
+
+1. POST method can be used to add a product.
+2. GET all method can be used with page and size values.
+3. GET by ID can be used to get one product.
+4. PUT method can be used to change product details.
+5. DELETE method can be used to delete a product.
+
+The project was tested by running the application and checking the APIs in Postman.
