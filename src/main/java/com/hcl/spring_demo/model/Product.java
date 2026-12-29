@@ -1,4 +1,4 @@
-package com.student.ecommerce.model;
+package com.hcl.spring_demo.model;
 
 import jakarta.persistence.Embedded;
 import jakarta.persistence.Entity;

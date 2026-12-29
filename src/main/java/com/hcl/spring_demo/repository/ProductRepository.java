@@ -1,6 +1,6 @@
-package com.student.ecommerce.repository;
+package com.hcl.spring_demo.repository;
 
-import com.student.ecommerce.model.Product;
+import com.hcl.spring_demo.model.Product;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface ProductRepository extends JpaRepository<Product, Integer> {

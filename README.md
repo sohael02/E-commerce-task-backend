@@ -28,15 +28,17 @@ Server: http://localhost:8080
 
 ## APIs
 
-POST /api/products
+POST /products
 
-GET /api/products?page=0&size=5
+GET /products
 
-GET /api/products/{id}
+GET /products/pagination?page=0&size=5
 
-PUT /api/products/{id}
+GET /products/{id}
 
-DELETE /api/products/{id}
+PUT /products/{id}
+
+DELETE /products/{id}
 
 ## Postman testing
 

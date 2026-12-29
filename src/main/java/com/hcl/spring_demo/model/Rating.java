@@ -1,4 +1,4 @@
-package com.student.ecommerce.model;
+package com.hcl.spring_demo.model;
 
 import jakarta.persistence.Embeddable;
 import jakarta.validation.constraints.DecimalMax;

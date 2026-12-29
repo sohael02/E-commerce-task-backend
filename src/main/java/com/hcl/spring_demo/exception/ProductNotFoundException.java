@@ -1,4 +1,4 @@
-package com.student.ecommerce.exception;
+package com.hcl.spring_demo.exception;
 
 public class ProductNotFoundException extends RuntimeException {
     public ProductNotFoundException(Integer id) {

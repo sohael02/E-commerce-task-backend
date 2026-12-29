@@ -1,9 +1,9 @@
-package com.student.ecommerce;
+package com.hcl.spring_demo;
 
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.student.ecommerce.model.Product;
-import com.student.ecommerce.repository.ProductRepository;
+import com.hcl.spring_demo.model.Product;
+import com.hcl.spring_demo.repository.ProductRepository;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.core.io.ClassPathResource;
 import org.springframework.stereotype.Component;
@@ -12,11 +12,10 @@ import java.util.List;
 
 @Component
 public class ProductDataLoader implements CommandLineRunner {
-    private final ProductRepository productRepository;
-    private final ObjectMapper objectMapper;
+    private ProductRepository productRepository;
+    private ObjectMapper objectMapper;
 
-    public ProductDataLoader(ProductRepository productRepository,
-                             ObjectMapper objectMapper) {
+    public ProductDataLoader(ProductRepository productRepository, ObjectMapper objectMapper) {
         this.productRepository = productRepository;
         this.objectMapper = objectMapper;
     }
@@ -25,8 +24,7 @@ public class ProductDataLoader implements CommandLineRunner {
     public void run(String... args) throws Exception {
         if (productRepository.count() == 0) {
             ClassPathResource resource = new ClassPathResource("products.json");
-            List<Product> products = objectMapper.readValue(
-                    resource.getInputStream(),
+            List<Product> products = objectMapper.readValue(resource.getInputStream(),
                     new TypeReference<List<Product>>() {});
 
             for (Product product : products) {

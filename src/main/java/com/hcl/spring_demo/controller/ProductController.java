@@ -1,8 +1,8 @@
-package com.student.ecommerce.controller;
+package com.hcl.spring_demo.controller;
 
-import com.student.ecommerce.exception.ProductNotFoundException;
-import com.student.ecommerce.model.Product;
-import com.student.ecommerce.repository.ProductRepository;
+import com.hcl.spring_demo.exception.ProductNotFoundException;
+import com.hcl.spring_demo.model.Product;
+import com.hcl.spring_demo.repository.ProductRepository;
 import jakarta.validation.Valid;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
@@ -13,7 +13,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
-@RequestMapping("/api/products")
+@RequestMapping("/products")
 public class ProductController {
     private ProductRepository productRepository;
 
@@ -29,11 +29,15 @@ public class ProductController {
     }
 
     @GetMapping
-    public Page<Product> getAllProducts(
+    public java.util.List<Product> getAllProducts() {
+        return productRepository.findAll();
+    }
+
+    @GetMapping("/pagination")
+    public Page<Product> getProducts(
             @RequestParam(defaultValue = "0") int page,
-            @RequestParam(defaultValue = "5") int size,
-            @RequestParam(defaultValue = "id") String sortBy) {
-        Pageable pageable = PageRequest.of(page, size, Sort.by(sortBy));
+            @RequestParam(defaultValue = "5") int size) {
+        Pageable pageable = PageRequest.of(page, size);
         return productRepository.findAll(pageable);
     }
 

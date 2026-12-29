@@ -1,11 +1,11 @@
-package com.student.ecommerce;
+package com.hcl.spring_demo;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class EcommerceApplication {
+public class SpringDemoApplication {
     public static void main(String[] args) {
-        SpringApplication.run(EcommerceApplication.class, args);
+        SpringApplication.run(SpringDemoApplication.class, args);
     }
 }

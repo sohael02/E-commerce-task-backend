@@ -11,10 +11,10 @@
         <relativePath/>
     </parent>
 
-    <groupId>com.student</groupId>
-    <artifactId>ecommerce-task-backend</artifactId>
+    <groupId>com.hcl</groupId>
+    <artifactId>spring-demo</artifactId>
     <version>1.0.0</version>
-    <name>E-commerce task backend</name>
+    <name>spring-demo</name>
     <description>FakeStore product CRUD backend</description>
 
     <properties>

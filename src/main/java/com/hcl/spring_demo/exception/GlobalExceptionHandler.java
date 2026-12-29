@@ -1,5 +1,6 @@
-package com.student.ecommerce.exception;
+package com.hcl.spring_demo.handler;
 
+import com.hcl.spring_demo.exception.ProductNotFoundException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.MethodArgumentNotValidException;
